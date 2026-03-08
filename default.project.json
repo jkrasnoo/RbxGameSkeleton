@@ -1,5 +1,5 @@
 {
-  "name": "Burn a Brainrot",
+  "name": "Skeleton",
   "tree": {
     "$className": "DataModel",
     "$ignoreUnknownInstances": true,
@@ -12,7 +12,10 @@
 
     "ReplicatedStorage": {
         "$className": "ReplicatedStorage",
-        "$path": "src/ReplicatedStorage"
+        "$path": "src/ReplicatedStorage",
+        "Packages":{
+          "$path": "Packages"
+        }
       
     },
 

@@ -1,8 +1,13 @@
 --!strict
 
-local UserInputService = game:GetService("UserInputService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local t = require(ReplicatedStorage.Packages.t)
+local vide = require(ReplicatedStorage.Packages.vide)
 
-local initialized:boolean = false
+local create, source = vide.create, vide.source
+
+print(t)
+local UserInputService = game:GetService("UserInputService")
 
 UserInputService.InputBegan:Connect(function(input, gameProcessedEvent)
 	if gameProcessedEvent then
